@@ -42,7 +42,7 @@ Two checkpoints in one phase, so a failure is unambiguous about which layer brok
       just check the `.ptx` in as a fixture — **do not** enable the CUDA language in CMake to get
       it. `project(imgjit LANGUAGES CXX)` is deliberate: NVRTC compiles at runtime, so a CUDA
       toolchain in the build is unnecessary, and enabling it invites `<<<>>>` and cudart linkage
-      (invariant 8).image.pngimage.pngimage.pngimage.pngimage.pngimage.pngGo over every new file/edit that you made in this phase and walk me through on a high level what they do and their purpose. Assume that I am a complete beginner to cuda and image processing techniques.
+      (invariant 8).image.pngimage.pngimage.pngimage.pngimage.pngimage.png
 - [x] **1b:** swap the AOT blob for `nvrtcCompileProgram` at runtime. Proves JIT plumbing on top
       of already-working driver plumbing.
 - [x] `CU_CHECK` / `NVRTC_CHECK` macros; dump generated PTX to disk for inspection
